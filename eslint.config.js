@@ -25,6 +25,29 @@ module.exports = [
   },
   js.configs.recommended,
   {
+    files: ['runner-strength/**/*.js'],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'script',
+      globals: {
+        Blob: 'readonly',
+        Date: 'readonly',
+        document: 'readonly',
+        JSON: 'readonly',
+        localStorage: 'readonly',
+        Math: 'readonly',
+        navigator: 'readonly',
+        Notification: 'readonly',
+        setInterval: 'readonly',
+        setTimeout: 'readonly',
+        clearInterval: 'readonly',
+        clearTimeout: 'readonly',
+        URL: 'readonly',
+        window: 'readonly'
+      }
+    }
+  },
+  {
     languageOptions: {
       ecmaVersion: 2022,
       sourceType: 'commonjs',
